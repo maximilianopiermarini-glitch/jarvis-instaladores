@@ -1,10 +1,10 @@
 {
-  "version": "0.14.0",
-  "pub_date": "2026-12-30T08:14:39.073Z",
+  "version": "0.15.0",
+  "pub_date": "2026-12-30T19:47:28.284Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVkdiaEMzWlhZZXNGT0VrMXlBUlJJRGptZVY2Tm9GaDRuZGtBNGlpNVEvUGZUQ2dvV2JsZXNyS3BmTTQ4TVFsOFFtYVl0enA3ZkxZdXgrVEs4MGtjbnZYQldqZVd0YlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE4NDc4CWZpbGU6SkFSVklTXzAuMTQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4wCnFSb0xwSE5QUzJHUVVuQkFvYVp6Vkc0TUxqZ3hyUGZkd1hJZ282d0xkUHRHR3hZaDhUWWQ0S21qSFYyR3c4ekpaRCtDTGluc0hRWWMyc1FKTkYxYUF3PT0K",
-      "url": "https://raw.githubusercontent.com/maximilianopiermarini-glitch/jarvis-instaladores/main/JARVIS_0.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVkdiaEMzWlhZZWs5eGhEMzYvVVgydG9sdUVPTitGcTRUcWo2VDQ2M3pHMEJkRlJkTXkvN0FaRVZrQS84MUtsdURLT01mL08vYnBZNDlIeWZjd1lQbmpRWUU0a2ZkK2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYwMDQ4CWZpbGU6SkFSVklTXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wCjkwV1NjZ09Bbkx3aXh2N0MvNHlLdzA4SXhoMXB5VXBsQ05XYnJDUTNWNHpiSmtxZjh0RnZNQS9PRjMwaXRwY0hid2VKSWszYUR4OFQ2OVBianc3UUFnPT0K",
+      "url": "https://raw.githubusercontent.com/maximilianopiermarini-glitch/jarvis-instaladores/main/JARVIS_0.15.0_x64-setup.exe"
     }
   }
 }
